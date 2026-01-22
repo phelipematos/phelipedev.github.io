@@ -1,0 +1,278 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phelipe Matos</title>
+    <link rel="stylesheet" href="Style.css">
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+    <header>
+        <nav>
+            <h1><span class="nome-phelipe">Phelipe</span><span class="nome-matos">Matos</span></h1>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#English Version">English Version</a></li>
+                <li><a href="#Entre em contato" class="contato">Entre em contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <section id="inicio">
+            <div class="container-texto">
+                <h2>Olá</h2>
+                <h2 class="titulo-principal">Me chamo, <span class="nome-destaque">Phelipe Matos.</span></h2>
+                <h3>Desenvolvedor Front-End</h3>
+                <p>Sou um desenvolvedor web apaixonado por criar experiências digitais rápidas, responsivas e com foco em performance. Tenho sólida experiência em projetos profissionais utilizando tecnologias modernas como HTML5, CSS3, JavaScript, React.js e Tailwind CSS. Sou apaixonado por desenvolver componentes reutilizáveis, Design Systems, animações fluidas e por evoluir continuamente a performance e acessibilidade das aplicações web.</p>
+                <hr class="linha-divisoria">
+                <button>Download CV</button>
+                <button>Mais</button>
+            </div>
+            <div class="container-imagem">
+                <img src="Fundo roxo.png" alt="Foto de Phelipe Matos com fundo roxo">
+                                <div class="redes-container">
+                                    <div class="redes-wrapper">
+                                        <span class="redes-label">Redes Sociais</span>
+                                        <div class="redes-sociais">
+                                            <a class="icon-circle linkedin" href="https://linkedin.com/in/seu-linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                                                <i class="fab fa-linkedin"></i>
+                                            </a>
+                                            <a class="icon-circle instagram" href="https://instagram.com/seu-instagram" target="_blank" rel="noopener noreferrer" title="Instagram">
+                                                <i class="fab fa-instagram"></i>
+                                            </a>
+                                            <a class="icon-circle whatsapp" href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+                                                <i class="fab fa-whatsapp"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <p>Fale sobre você</p>
+        </section>
+
+        <section id="O que eu ofereço">
+            <h2>O que eu ofereço</h2>
+            
+            <!-- CARROSSEL -->
+            <div class="carrossel-container">
+                <button class="carrossel-btn prev" onclick="moverCarrossel(-1)">&#10094;</button>
+                
+                <div class="carrossel">
+                    <div class="carrossel-item">
+                        <div class="card-servico">
+                            <i class="fas fa-pencil-ruler"></i>
+                            <h3>Design de Conteúdo Web</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="carrossel-item">
+                        <div class="card-servico">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h3>Design de App Mobile</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="carrossel-item">
+                        <div class="card-servico">
+                            <i class="fas fa-globe"></i>
+                            <h3>Web Design</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carrossel-btn next" onclick="moverCarrossel(1)">&#10095;</button>
+            </div>
+
+            <!-- ESTATÍSTICAS -->
+            <div class="estatisticas">
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>01</h3>
+                    <p>Clientes Online</p>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>01</h3>
+                    <p>Projetos Completos</p>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-star"></i>
+                    <h3>4.5</h3>
+                    <p>Avaliação</p>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>01</h3>
+                    <p>Meses de Experiência</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE PROJETOS -->
+        <section id="projetos">
+            <h2>Meus Projetos</h2>
+            <div class="projetos-grid">
+                <div class="projeto-card">
+                    <div class="projeto-imagem">
+                        <img src="" alt="Projeto 1">
+                    </div>
+                    <div class="projeto-conteudo">
+                        <h3>Projeto 1</h3>
+                        <p>Descrição do seu projeto aqui</p>
+                        <div class="projeto-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="projeto-link">Ver Projeto</a>
+                    </div>
+                </div>
+
+                <div class="projeto-card">
+                    <div class="projeto-imagem">
+                        <img src="" alt="Projeto 2">
+                    </div>
+                    <div class="projeto-conteudo">
+                        <h3>Projeto 2</h3>
+                        <p>Descrição do seu projeto aqui</p>
+                        <div class="projeto-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">API</span>
+                        </div>
+                        <a href="#" class="projeto-link">Ver Projeto</a>
+                    </div>
+                </div>
+
+                <div class="projeto-card">
+                    <div class="projeto-imagem">
+                        <img src="" alt="Projeto 3">
+                    </div>
+                    <div class="projeto-conteudo">
+                        <h3>Projeto 3</h3>
+                        <p>Descrição do seu projeto aqui</p>
+                        <div class="projeto-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Tailwind</span>
+                            <span class="tag">Responsivo</span>
+                        </div>
+                        <a href="#" class="projeto-link">Ver Projeto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CTA (CHAMADA PARA AÇÃO) -->
+        <section id="cta">
+            <h1>Tem algum projeto em mente?</h1>
+            <p>Estou disponível para trabalhos como freelancer. Vamos conversar sobre sua ideia!</p>
+            <div class="cta-buttons">
+                <a href="#projetos" class="btn-primario">Mais Projetos</a>
+                <a href="mailto:seu-email@exemplo.com" class="btn-secundario">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO POR QUE ME CONTRATAR -->
+        <section id="porque-contratar">
+            <h2>Por que me contratar?</h2>
+            <div class="diferenciais-grid">
+                <div class="diferencial-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Dedicado</h3>
+                    <p>Compromisso total com cada projeto e prazos</p>
+                </div>
+
+                <div class="diferencial-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>Comunicativo</h3>
+                    <p>Mantém você sempre informado sobre o progresso</p>
+                </div>
+
+                <div class="diferencial-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Cooperativo</h3>
+                    <p>Trabalha bem em equipe e aceita feedback</p>
+                </div>
+
+                <div class="diferencial-card">
+                    <i class="fas fa-smile"></i>
+                    <h3>Otimista</h3>
+                    <p>Sempre buscando soluções criativas e inovadoras</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO FERRAMENTAS E HABILIDADES -->
+        <section id="habilidades">
+            <h2>Ferramentas e Habilidades</h2>
+            <div class="habilidades-grid">
+                <div class="habilidade-item">
+                    <i class="fab fa-html5"></i>
+                    <p>HTML</p>
+                </div>
+
+                <div class="habilidade-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <p>CSS</p>
+                </div>
+
+                <div class="habilidade-item">
+                    <i class="fab fa-figma"></i>
+                    <p>Figma</p>
+                </div>
+
+                <div class="habilidade-item">
+                    <i class="fab fa-js-square"></i>
+                    <p>JavaScript</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO FALE COMIGO -->
+        <section id="contato">
+            <h2>Fale Comigo</h2>
+            <div class="contato-info">
+                <div class="contato-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Telefone</h3>
+                    <p><a href="tel:+5511999999999">(11) 99999-9999</a></p>
+                </div>
+
+                <div class="contato-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:seu-email@exemplo.com">seu-email@exemplo.com</a></p>
+                </div>
+
+                <div class="contato-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Endereço</h3>
+                    <p>São Paulo, SP - Brasil</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2026 Phelipe Matos. Todos os direitos reservados.</p>
+        <p><a href="mailto:seu-email@exemplo.com">Email</a> | <a href="https://linkedin.com">LinkedIn</a></p>
+    </footer>
+</body>
+</html>
